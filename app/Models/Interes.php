@@ -9,6 +9,8 @@ class Interes extends Model
 {
     use HasFactory;
 
+    protected $table = 'intereses';
+
     protected $fillable = [
         'nombre',
         'descripcion',
