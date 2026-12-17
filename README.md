@@ -1,8 +1,6 @@
 # Registro y panel de usuario
 
-Aplicación web para administrar personas e intereses. Al iniciar sesión, el panel muestra cuántas personas, intereses y cuentas de usuario hay en la base de datos.
-
-[Portafolio de Briana Chang](https://brichang625.github.io/) · [Historial](https://github.com/brichang625/laravel/commits)
+Materia: Lenguajes de Programación | Periodo: 2026-2 | Estado: En desarrollo
 
 ## Capturas / Demo
 
@@ -50,12 +48,20 @@ Abre [la aplicación local](http://127.0.0.1:8000) y sigue la demo. Para consult
 ## Métricas de Progreso
 
 | Indicador | Valor |
-|---|---|
-| Commits al actualizar este README | 6 |
-| Issues / PRs fusionados | 0 / 0 |
+|---|---:|
+| [Commits totales](https://github.com/brichang625/laravel/commits/main/) | 7 |
+| [Issues](https://github.com/brichang625/laravel/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/laravel/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
 | Cobertura de pruebas | Sin medir |
-| Última actualización | 2026-12-16 |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
 
 ## Reflexión y Aprendizajes
 
-El panel calcula cada total desde un modelo distinto. Separar las cuentas de acceso de las personas registradas permite comprobar qué dato cambió después de una operación. Blade presenta los resultados y el controlador se encarga de consultarlos.\n\nUna mejora sería automatizar dos comprobaciones: que un visitante sin sesión no pueda ver el panel y que crear una persona solo modifique el contador correspondiente.
+- **Habilidades desarrolladas.** Aprendí a separar la autenticación de la gestión de personas y a pasar datos del controlador a las vistas.
+
+- **Qué funcionó bien.** Consultar cada modelo por separado permite comprobar que crear una persona solo debe cambiar su contador, sin crear una cuenta de acceso.
+
+- **Qué se podría mejorar.** Automatizaría la prueba de acceso sin sesión y la comparación de los tres contadores antes y después de registrar una persona.
+
+- **Conceptos clave aplicados.** Modelo, vista y controlador, rutas protegidas, consultas de agregación y sesiones.
